@@ -30,7 +30,7 @@ desde el selector `?colores`.
 | Archivo | Uso |
 | --- | --- |
 | `iconhero.svg` | Cuadro K para el header y las páginas internas |
-| `logotype.svg` | Wordmark negro para el header y las páginas internas |
+| `logotype.svg` | Wordmark negro para el header, las páginas internas y el ticket de facturación |
 | `logotypeyellow.svg` | Wordmark amarillo para el footer (animación por letra) |
 | `favicon.svg` | Icono de pestaña en `index.html`, `gracias.html` y `legales.html` |
 

@@ -31,6 +31,7 @@ Abre `http://localhost:5500`. No hay build ni npm.
   `assets/vendor/`, sin CDN). Respeta `prefers-reduced-motion`.
 - **Marca:** logos oficiales de Koon en `assets/img/`: `iconhero.svg` + `logotype.svg`
   en el header y páginas internas (el cuadro conserva su giro al hover),
+  `logotype.svg` también en el ticket de facturación,
   `logotypeyellow.svg` en el footer con animación por letra y `favicon.svg` como
   icono de pestaña. El logo de INDEXSA sigue pendiente.
 - **Hero:** copy aprobado por el cliente: «Gestión administrativa para

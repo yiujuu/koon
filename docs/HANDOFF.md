@@ -83,8 +83,10 @@ python3 -m http.server 5500 --bind 127.0.0.1
    `logotype.svg`; el cuadro conserva el giro a `6deg` al hover. El footer usa
    `logotypeyellow.svg` inline, con las cuatro letras como `<g>` para conservar
    la subida escalonada por scroll y el salto de las impares al hover. El
-   favicon es `favicon.svg` en las tres páginas. El logo de INDEXSA sigue
-   pendiente.
+   favicon es `favicon.svg` en las tres páginas. El ticket de facturación usa
+   `logotype.svg` a 18 px de alto (mismo ancho visual que el wordmark anterior) y
+   la ranura de la impresora está en el borde inferior para que el papel nazca
+   de ahí. El logo de INDEXSA sigue pendiente.
 
 ## 5. Revisión hecha con Playwright
 
