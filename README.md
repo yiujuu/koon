@@ -21,6 +21,8 @@ Abre `http://localhost:5500`. No hay build ni npm.
   `#F6C445`; el verde `#1F8A4C` queda para sellos, checks y WhatsApp. Titulares
   en Bricolage Grotesque, texto en Figtree. El ticket/comanda es el motivo
   gráfico. Detalle en [`docs/DIRECCION-VISUAL.md`](docs/DIRECCION-VISUAL.md).
+- **Responsive:** el panel «Hecho para México» reduce escala de título, platos y
+  padding cuando el alto es ≤760 px, para que las etiquetas no se recorten.
 - **Producto:** las fotos de stock dentro de marcos se sustituyeron por la
   interfaz dibujada en HTML (`mockups.css`): cocina, tienda en línea, caja,
   portal de facturación y sucursales. Son ilustraciones; se reemplazan por
