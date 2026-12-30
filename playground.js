@@ -2,7 +2,7 @@
    KOON · Selector de color principal (herramienta para el cliente)
    Solo se carga cuando la dirección lleva ?colores  (index.html lo decide).
      index.html?colores           → abre el panel con el color actual
-     index.html?colores=1F8A4C    → abre el panel con ese color ya aplicado
+     index.html?colores=F6C445    → abre el panel con ese color ya aplicado
 
    Cambia una sola variable, --chile, y dos que dependen de ella:
      --en-chile      texto e iconos sobre el color (oscuro o claro, el que se lea mejor)
@@ -15,7 +15,7 @@
 (function () {
   'use strict';
 
-  var ORIGINAL = '#1F8A4C';
+  var ORIGINAL = '#F6C445';
   var TINTA = '#1C1612';
   var PAPEL = '#FFFDF8';
   var HUESO = '#F6F1E7';
@@ -28,9 +28,9 @@
     ['Jitomate', '#E23B2E'],
     ['Terracota', '#C8553D'],
     ['Rosa mexicano', '#E4007C'],
-    ['Maíz', '#F6C445'],
+    ['Maíz (actual)', '#F6C445'],
     ['Limón', '#9BCB3C'],
-    ['Hierba (actual)', '#1F8A4C'],
+    ['Hierba', '#1F8A4C'],
     ['Verde botella', '#0F5B3A'],
     ['Azul talavera', '#1F4FD8'],
     ['Mole', '#6B3A2A']
@@ -191,7 +191,7 @@
   });
 
   /* ---------- color inicial: el de la dirección manda sobre el guardado ---------- */
-  var fromUrl = norm((location.search.match(/[?&]colores=([0-9a-f]{3,6})/i) || [])[1]);
+  var fromUrl = norm((location.search.match(/[?&](?:colores|colors)=([0-9a-f]{3,6})/i) || [])[1]);
   var saved = null;
   try { saved = norm(localStorage.getItem(KEY)); } catch (e) { saved = null; }
   apply(fromUrl || saved || ORIGINAL, !!fromUrl);

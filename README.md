@@ -2,8 +2,8 @@
 
 Landing estática para Koon / INDEXSA. La dirección visual actual es la
 **Fase 5 «La comanda»**: rediseño completo a partir de las seis referencias del
-cliente, pendiente de su validación. La Fase 4 anterior queda en el historial de
-git (tag `fase-4`).
+cliente, con el hero y el color principal aprobados en diciembre de 2026. La
+Fase 4 anterior queda en el historial de git (tag `fase-4`).
 
 ## Ver la landing
 
@@ -17,8 +17,8 @@ Abre `http://localhost:5500`. No hay build ni npm.
 
 ## Estado actual
 
-- **Diseño:** fondo hueso, tinta café y un solo color principal, hoy verde
-  `#1F8A4C` (el cliente no quería naranja; se puede comparar con `?colores`). Titulares
+- **Diseño:** fondo hueso, tinta café y un solo color principal, hoy **maíz**
+  `#F6C445`; el verde `#1F8A4C` queda para sellos, checks y WhatsApp. Titulares
   en Bricolage Grotesque, texto en Figtree. El ticket/comanda es el motivo
   gráfico. Detalle en [`docs/DIRECCION-VISUAL.md`](docs/DIRECCION-VISUAL.md).
 - **Producto:** las fotos de stock dentro de marcos se sustituyeron por la
@@ -27,9 +27,14 @@ Abre `http://localhost:5500`. No hay build ni npm.
   capturas reales cuando existan.
 - **Movimiento:** `motion.js` con GSAP + ScrollTrigger y Lenis (en
   `assets/vendor/`, sin CDN). Respeta `prefers-reduced-motion`.
-- **Contenido:** se conservaron todos los textos. Se añadieron dos piezas con
-  contenido del brief: la cinta con las cinco ideas y la sección «Hecho para
-  México» (para quién es).
+- **Hero:** copy aprobado por el cliente: «Gestión administrativa para
+  restaurantes, desde la operación hasta las finanzas.» / «Administra inventario,
+  compras, nómina, contabilidad y finanzas corporativas; controla pedidos, caja,
+  cocina y sucursales desde un sistema central.» Solo «Gestión administrativa»
+  queda resaltado.
+- **Contenido:** se conservaron los textos base; el hero se actualizó con el copy
+  aprobado. Se añadieron dos piezas con contenido del brief: la cinta con las cinco
+  ideas y la sección «Hecho para México» (para quién es).
 - **Formulario:** sigue siendo una simulación sin backend; redirige a
   `gracias.html`.
 - **WhatsApp:** el número real sigue pendiente en `script.js`
@@ -67,9 +72,9 @@ Abre `http://localhost:5500`. No hay build ni npm.
 | `--papel` | `#FFFDF8` | tarjetas, tickets, secciones alternas |
 | `--tinta` | `#1C1612` | texto, secciones oscuras |
 | `--tinta-2` | `#5A5048` | texto secundario |
-| `--chile` | `#1F8A4C` | color principal: botones y bloques de marca (el nombre viene de la primera propuesta en naranja) |
-| `--hierba` | `#1F8A4C` | checks y sellos |
-| `--maiz` | `#F6C445` | etiquetas pequeñas |
+| `--chile` | `#F6C445` | color principal: botones, logo, resaltados y bloques de marca |
+| `--hierba` | `#1F8A4C` | sellos, checks y WhatsApp |
+| `--maiz` | `#F6C445` | mismo maíz; alias para piezas existentes |
 
 ## Probar otro color principal
 
@@ -79,17 +84,18 @@ colores sin tocar código:
 
 ```
 http://localhost:5500/index.html?colores
-http://localhost:5500/index.html?colores=1F8A4C   ← abre con ese color
+http://localhost:5500/index.html?colores=F6C445   ← abre con ese color
 ```
 
 Aparece un panel con colores sugeridos, selector libre, aviso de legibilidad y
-un botón para copiar el enlace con el color elegido. Sin `?colores` el panel no
-se carga. Cuando se decida el color, se escribe en `--chile` y `playground.js`
+un botón para copiar el enlace con el color elegido. Sin `?colores` ni `?colors`
+el panel no se carga. Cuando se decida el color, se escribe en `--chile` y `playground.js`
 se puede borrar.
 
 ## Nota de contraste
 
-Con el verde `#1F8A4C`, el texto claro de los botones queda en ≈4.3:1, un poco
-por debajo del 4.5:1 de AA para texto normal (con texto oscuro sería ≈4.1:1). Un
-verde algo más oscuro lo resolvería. Las palabras verdes del titular (≈3.9:1) y
-«Koon» en el pie (≈4.1:1) valen por ser texto grande.
+Con el maíz `#F6C445`, los botones usan tinta `#1C1612` y pasan AA con holgura
+(≈11:1). El resaltado en maíz sobre hueso queda en ≈1.45:1: es una decisión
+visual aprobada por el cliente y no cumple AA para texto. Si hiciera falta, se
+reemplaza por `--chile-hondo` o por un bloque de color. El verde de sellos,
+checks y WhatsApp se conserva como color funcional.

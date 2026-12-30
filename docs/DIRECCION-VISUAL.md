@@ -1,3 +1,8 @@
+> **Nota de estado (dic 2026):** el cliente aprobó el hero y el color principal
+> maíz `#F6C445`; el verde queda para sellos, checks y WhatsApp. Este documento
+> conserva la exploración de la Fase 5; el estado aplicado está en README y
+> HANDOFF.
+
 # Dirección visual · Fase 5 «La comanda»
 
 Análisis de las seis referencias del cliente y la dirección que sale de ellas.

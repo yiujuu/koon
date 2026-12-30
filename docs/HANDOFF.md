@@ -49,7 +49,8 @@ python3 -m http.server 5500 --bind 127.0.0.1
 - `motion.js`: una función por pieza (hero, cinta, pila, flujo, escenario,
   impresora, platos, pie). Sin GSAP la página sigue completa.
 - `playground.js`: selector de color para el cliente; solo se carga con
-  `?colores` en la dirección. Cambia `--chile`, `--en-chile` y `--titulo-chile`.
+  `?colores` o `?colors` en la dirección. Cambia `--chile`, `--en-chile` y
+  `--titulo-chile`. El valor original es ahora maíz `#F6C445`.
 - `script.js`: sin cambios de lógica (formulario, acordeón, QR, WhatsApp,
   flotante). Solo se quitaron el reveal y la barra, que ahora viven en
   `motion.js`.
@@ -58,15 +59,18 @@ python3 -m http.server 5500 --bind 127.0.0.1
 
 ## 4. Decisiones que hay que respetar o discutir
 
-1. **No se cambiaron textos.** Lo añadido sale del brief: las cinco ideas
-   (cinta), «Hecho para México: CFDI, pesos y dólares, tickets y propina» y la
-   lista de a quién va dirigido.
+1. **Los textos base se conservaron; el hero cambió.** El H1 y el subtítulo
+   actuales son el copy aprobado por el cliente (dic 2026). Lo añadido en Fase 5
+   sale del brief: las cinco ideas (cinta), «Hecho para México: CFDI, pesos y
+   dólares, tickets y propina» y la lista de a quién va dirigido.
 2. **Datos de las pantallas dibujadas** («Tu Taquería», platillos, precios,
    folios, sucursales Centro / Boca del Río / Xalapa) son de ejemplo. No son
    clientes ni cifras reales.
-3. **Color principal verde `#1F8A4C`** por defecto (el cliente no quería
-   naranja). El texto de los botones es claro y queda en ≈4.3:1, justo por
-   debajo de AA; ver README. El naranja sigue disponible en `?colores`.
+3. **Color principal maíz `#F6C445`**, aprobado por el cliente (dic 2026).
+   El verde `#1F8A4C` queda para sellos, checks y WhatsApp. Los botones usan texto
+   tinta y pasan AA (≈11:1). El resaltado del H1 en maíz sobre hueso queda en
+   ≈1.45:1: es una decisión visual aprobada, no AA. `?colores` / `?colors`
+   conserva el selector.
 4. **Dos familias tipográficas**, como pide el brief. El ticket no usa
    monoespaciada por eso.
 5. **Nada prometido que no exista:** no se mencionan Uber Eats, lealtad,

@@ -1,6 +1,6 @@
 /* ==========================================================================
    KOON · Landing — Fase 5 «La comanda»
-   Sistema: fondo hueso, tinta café y un solo color principal (--chile, hoy verde #1F8A4C;
+   Sistema: fondo hueso, tinta café y un solo color principal (--chile, hoy maíz #F6C445;
    el nombre de la variable viene de la primera propuesta en naranja).
    Display: Bricolage Grotesque · Texto: Figtree
    Índice
@@ -24,12 +24,12 @@
   --linea: #E0D7C6;
   --linea-2: #CFC4B0;
   /* Color principal. Todo lo demás se deriva de aquí (ver playground.js). */
-  --chile: #1F8A4C;
+  --chile: #F6C445;
   --chile-hondo: color-mix(in oklab, var(--chile) 80%, #000);
   --chile-suave: color-mix(in oklab, var(--chile) 20%, var(--papel));
   --chile-vivo: color-mix(in oklab, var(--chile) 88%, #fff);
-  --en-chile: var(--papel);        /* texto e iconos sobre el color principal */
-  --titulo-chile: var(--papel);    /* título gigante sobre el color principal */
+  --en-chile: var(--tinta);        /* texto e iconos sobre el color principal */
+  --titulo-chile: var(--tinta);    /* título gigante sobre el color principal */
   --hierba: #1F8A4C;
   --hierba-hondo: #166B3A;
   --hierba-suave: #DCEEDD;
