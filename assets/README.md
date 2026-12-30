@@ -24,15 +24,18 @@ al borde del plato, fondo transparente, 720 × 720 px, mismo nombre de archivo.
 
 ## Logos oficiales
 
-Archivos de marca entregados por el cliente. Se usan tal cual; no se recolorean
-desde el selector `?colores`.
+Archivos de marca entregados por el cliente. Los originales se conservan; para
+los elementos negros se usan variantes tinta `#1C1612` (la misma del H1), sin
+recolorear desde el selector `?colores`. El cuadro K mantiene su fondo amarillo y
+el footer conserva el wordmark amarillo original.
 
 | Archivo | Uso |
 | --- | --- |
-| `iconhero.svg` | Cuadro K para el header y las páginas internas |
-| `logotype.svg` | Wordmark negro para el header, las páginas internas y el ticket de facturación |
+| `iconhero-ink.svg` | Cuadro K con la K en tinta; header y páginas internas |
+| `logotype-ink.svg` | Wordmark en tinta; header, páginas internas y ticket de facturación |
+| `favicon-ink.svg` | Icono de pestaña en tinta; tres páginas |
+| `iconhero.svg` / `logotype.svg` / `favicon.svg` | Originales en negro; se conservan como fuente |
 | `logotypeyellow.svg` | Wordmark amarillo para el footer (animación por letra) |
-| `favicon.svg` | Icono de pestaña en `index.html`, `gracias.html` y `legales.html` |
 
 ## Pantallas del producto
 

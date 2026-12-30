@@ -268,11 +268,6 @@ table { border-collapse: collapse; width: 100%; }
 .logo:hover .logo__mark { rotate: 6deg; }
 .logo__name { display: flex; align-items: center; line-height: 0; }
 .logo__name img { height: 22px; width: auto; }
-.logo__maker {
-  display: none;
-  padding-left: 9px; border-left: 1px solid var(--linea-2);
-  font-size: .6875rem; font-weight: 600; letter-spacing: .16em; color: var(--tinta-3);
-}
 .nav__links { display: none; align-items: center; gap: 4px; }
 .nav__links a {
   padding: 10px 16px; border-radius: 999px;
@@ -282,7 +277,6 @@ table { border-collapse: collapse; width: 100%; }
 .nav__links a:hover { background: var(--hueso-2); }
 @media (min-width: 860px) {
   .nav__links { display: flex; }
-  .logo__maker { display: inline; }
 }
 @media (max-width: 380px) {
   .logo__mark { width: 26px; height: 26px; }

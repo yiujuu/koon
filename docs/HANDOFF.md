@@ -79,14 +79,16 @@ python3 -m http.server 5500 --bind 127.0.0.1
 5. **Nada prometido que no exista:** no se mencionan Uber Eats, lealtad,
    entrega a domicilio, reservaciones ni terminal bancaria.
 6. **Formulario sin backend** y **WhatsApp sin número**, como antes.
-7. **Logos oficiales de Koon:** header y páginas internas usan `iconhero.svg` y
-   `logotype.svg`; el cuadro conserva el giro a `6deg` al hover. El footer usa
-   `logotypeyellow.svg` inline, con las cuatro letras como `<g>` para conservar
-   la subida escalonada por scroll y el salto de las impares al hover. El
-   favicon es `favicon.svg` en las tres páginas. El ticket de facturación usa
-   `logotype.svg` a 18 px de alto (mismo ancho visual que el wordmark anterior) y
-   la ranura de la impresora está en el borde inferior para que el papel nazca
-   de ahí. El logo de INDEXSA sigue pendiente.
+7. **Logos oficiales de Koon:** header y páginas internas usan
+   `iconhero-ink.svg` y `logotype-ink.svg`, variantes con la tinta `#1C1612` del
+   H1; el cuadro conserva su fondo maíz y el giro a `6deg` al hover. Se retiró el
+   descriptor “INDEXSA” del header. El footer usa `logotypeyellow.svg` inline,
+   con las cuatro letras como `<g>` para conservar la subida escalonada por
+   scroll y el salto de las impares al hover. El favicon es `favicon-ink.svg` en
+   las tres páginas. El ticket de facturación usa `logotype-ink.svg` a 18 px de
+   alto (mismo ancho visual que el wordmark anterior) y la ranura de la impresora
+   está en el borde inferior para que el papel nazca de ahí. El logo de INDEXSA
+   del pie sigue pendiente.
 
 ## 5. Revisión hecha con Playwright
 

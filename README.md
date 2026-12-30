@@ -29,11 +29,11 @@ Abre `http://localhost:5500`. No hay build ni npm.
   capturas reales cuando existan.
 - **Movimiento:** `motion.js` con GSAP + ScrollTrigger y Lenis (en
   `assets/vendor/`, sin CDN). Respeta `prefers-reduced-motion`.
-- **Marca:** logos oficiales de Koon en `assets/img/`: `iconhero.svg` + `logotype.svg`
-  en el header y páginas internas (el cuadro conserva su giro al hover),
-  `logotype.svg` también en el ticket de facturación,
-  `logotypeyellow.svg` en el footer con animación por letra y `favicon.svg` como
-  icono de pestaña. El logo de INDEXSA sigue pendiente.
+- **Marca:** logos oficiales de Koon en `assets/img/`. El sitio usa variantes
+  tinta (`iconhero-ink.svg`, `logotype-ink.svg`, `favicon-ink.svg`) con el mismo
+  `#1C1612` del H1; el cuadrito conserva su fondo maíz. Se retiró el descriptor
+  “INDEXSA” del header. El footer usa `logotypeyellow.svg` con animación por
+  letra. El logo de INDEXSA del pie sigue pendiente.
 - **Hero:** copy aprobado por el cliente: «Gestión administrativa para
   restaurantes, desde la operación hasta las finanzas.» / «Administra inventario,
   compras, nómina, contabilidad y finanzas corporativas; controla pedidos, caja,
