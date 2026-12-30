@@ -1,6 +1,6 @@
 # Assets de Koon
 
-Todo lo que hay aquí es provisional salvo `vendor/`.
+Todo lo que hay aquí es provisional salvo `vendor/` y los logos oficiales de Koon.
 
 ## Platos (`img/`)
 
@@ -21,6 +21,18 @@ Licencia de Pexels: https://www.pexels.com/license/
 
 Para reemplazarlas: foto cenital del plato completo, recorte cuadrado ajustado
 al borde del plato, fondo transparente, 720 × 720 px, mismo nombre de archivo.
+
+## Logos oficiales
+
+Archivos de marca entregados por el cliente. Se usan tal cual; no se recolorean
+desde el selector `?colores`.
+
+| Archivo | Uso |
+| --- | --- |
+| `iconhero.svg` | Cuadro K para el header y las páginas internas |
+| `logotype.svg` | Wordmark negro para el header y las páginas internas |
+| `logotypeyellow.svg` | Wordmark amarillo para el footer (animación por letra) |
+| `favicon.svg` | Icono de pestaña en `index.html`, `gracias.html` y `legales.html` |
 
 ## Pantallas del producto
 

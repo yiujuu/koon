@@ -374,7 +374,8 @@
      --------------------------------------------------------------------- */
   var word = $('[data-word]');
   if (word) {
-    gsap.from(word.children, {
+    var letters = $$('[data-word-letter] path', word);
+    gsap.from(letters.length ? letters : word.children, {
       yPercent: 70, stagger: 0.08, ease: 'none',
       scrollTrigger: { trigger: word, start: 'top bottom', end: 'bottom bottom', scrub: 0.6 }
     });

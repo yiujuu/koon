@@ -56,6 +56,8 @@ python3 -m http.server 5500 --bind 127.0.0.1
   `motion.js`.
 - `<head>` de `index.html`: añade `.motion` si el usuario no pide menos
   movimiento y la retira a los 3.5 s si `motion.js` no cargó.
+- `assets/img/`: platos provisionales y logos oficiales de Koon (`iconhero.svg`,
+  `logotype.svg`, `logotypeyellow.svg`, `favicon.svg`).
 
 ## 4. Decisiones que hay que respetar o discutir
 
@@ -77,6 +79,12 @@ python3 -m http.server 5500 --bind 127.0.0.1
 5. **Nada prometido que no exista:** no se mencionan Uber Eats, lealtad,
    entrega a domicilio, reservaciones ni terminal bancaria.
 6. **Formulario sin backend** y **WhatsApp sin número**, como antes.
+7. **Logos oficiales de Koon:** header y páginas internas usan `iconhero.svg` y
+   `logotype.svg`; el cuadro conserva el giro a `6deg` al hover. El footer usa
+   `logotypeyellow.svg` inline, con las cuatro letras como `<g>` para conservar
+   la subida escalonada por scroll y el salto de las impares al hover. El
+   favicon es `favicon.svg` en las tres páginas. El logo de INDEXSA sigue
+   pendiente.
 
 ## 5. Revisión hecha con Playwright
 

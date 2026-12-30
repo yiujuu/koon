@@ -2,8 +2,8 @@
 
 Landing estática para Koon / INDEXSA. La dirección visual actual es la
 **Fase 5 «La comanda»**: rediseño completo a partir de las seis referencias del
-cliente, con el hero y el color principal aprobados en diciembre de 2026. La
-Fase 4 anterior queda en el historial de git (tag `fase-4`).
+cliente, con el hero, el color principal y los logos oficiales integrados en
+diciembre de 2026. La Fase 4 anterior queda en el historial de git (tag `fase-4`).
 
 ## Ver la landing
 
@@ -27,6 +27,10 @@ Abre `http://localhost:5500`. No hay build ni npm.
   capturas reales cuando existan.
 - **Movimiento:** `motion.js` con GSAP + ScrollTrigger y Lenis (en
   `assets/vendor/`, sin CDN). Respeta `prefers-reduced-motion`.
+- **Marca:** logos oficiales de Koon en `assets/img/`: `iconhero.svg` + `logotype.svg`
+  en el header y páginas internas (el cuadro conserva su giro al hover),
+  `logotypeyellow.svg` en el footer con animación por letra y `favicon.svg` como
+  icono de pestaña. El logo de INDEXSA sigue pendiente.
 - **Hero:** copy aprobado por el cliente: «Gestión administrativa para
   restaurantes, desde la operación hasta las finanzas.» / «Administra inventario,
   compras, nómina, contabilidad y finanzas corporativas; controla pedidos, caja,

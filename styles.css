@@ -261,12 +261,13 @@ table { border-collapse: collapse; width: 100%; }
 .logo__mark {
   display: grid; place-items: center;
   width: 34px; height: 34px; border-radius: 11px;
-  background: var(--chile); color: var(--en-chile);
+  background: transparent; color: var(--en-chile);
   rotate: -6deg; transition: rotate .4s var(--ease);
 }
-.logo__mark svg { width: 24px; height: 24px; }
+.logo__mark img { width: 100%; height: 100%; }
 .logo:hover .logo__mark { rotate: 6deg; }
-.logo__name { font-family: var(--display); font-weight: 800; font-size: 1.5rem; letter-spacing: -.04em; }
+.logo__name { display: flex; align-items: center; line-height: 0; }
+.logo__name img { height: 30px; width: auto; }
 .logo__maker {
   display: none;
   padding-left: 12px; border-left: 1px solid var(--linea-2);
@@ -284,9 +285,14 @@ table { border-collapse: collapse; width: 100%; }
   .logo__maker { display: inline; }
 }
 @media (max-width: 380px) {
-  .logo__name { font-size: 1.3rem; }
+  .logo__name img { height: 26px; }
   .nav__pill .btn { padding: 0 14px; }
   .nav__pill .btn__arrow { display: none; }
+}
+@media (max-width: 340px) {
+  .logo { gap: 8px; }
+  .logo__mark { width: 30px; height: 30px; }
+  .logo__name img { height: 19px; }
 }
 
 /* 5. HERO Y CINTA --------------------------------------------------------- */
@@ -915,17 +921,15 @@ html:not(.js) .faq__panel { grid-template-rows: 1fr; }
   font-size: .625rem; font-weight: 600; letter-spacing: .14em; color: rgba(246, 241, 231, .55);
 }
 .footer__word {
-  display: flex; justify-content: center;
+  display: block;
   margin-top: 8px;
-  font-family: var(--display); font-weight: 800; font-size: clamp(7rem, 36vw, 34rem);
-  line-height: .74; letter-spacing: -.075em; color: var(--chile);
-  font-variation-settings: "opsz" 96;
-  overflow: hidden; padding-bottom: .04em;
+  color: var(--maiz);
+  overflow: hidden;
   user-select: none;
 }
-.footer__word span { display: inline-block; will-change: transform; transition: translate .5s var(--ease), color .3s; }
-.footer__word:hover span { color: var(--maiz); }
-.footer__word:hover span:nth-child(odd) { translate: 0 -3%; }
+.footer__logotype { width: 100%; height: auto; }
+.footer__letter { transform-box: fill-box; transform-origin: 50% 100%; transition: transform .5s var(--ease); }
+.footer__word:hover .footer__letter:nth-child(odd) { transform: translateY(-3%); }
 .footer__bottom {
   display: flex; flex-wrap: wrap; justify-content: space-between; gap: 8px 24px;
   padding-block: 22px 28px; border-top: 1px solid rgba(246, 241, 231, .16);
