@@ -305,7 +305,7 @@ table { border-collapse: collapse; width: 100%; }
   line-height: .95; letter-spacing: -.045em;
   font-variation-settings: "opsz" 96;
 }
-.hero__title .hl { color: var(--chile); }
+.hero__title .hl { color: inherit; padding: 0 .04em; margin: 0 -.02em; background-image: linear-gradient(to bottom, transparent 54%, var(--chile) 54%, var(--chile) 90%, transparent 90%); background-repeat: no-repeat; border-radius: .06em; box-decoration-break: clone; -webkit-box-decoration-break: clone; }
 .hero__sub {
   margin-top: 24px; max-width: 30em;
   font-size: clamp(1.125rem, 1.55vw, 1.3125rem); line-height: 1.45; color: var(--tinta-2);

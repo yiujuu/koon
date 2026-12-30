@@ -68,9 +68,10 @@ python3 -m http.server 5500 --bind 127.0.0.1
    clientes ni cifras reales.
 3. **Color principal maíz `#F6C445`**, aprobado por el cliente (dic 2026).
    El verde `#1F8A4C` queda para sellos, checks y WhatsApp. Los botones usan texto
-   tinta y pasan AA (≈11:1). El resaltado del H1 en maíz sobre hueso queda en
-   ≈1.45:1: es una decisión visual aprobada, no AA. `?colores` / `?colors`
-   conserva el selector.
+   tinta y pasan AA (≈11:1). El H1 usa el maíz como marcador detrás de
+   «administrativa», «operación» y «finanzas», con letra tinta; no como color de
+   texto. El maíz como tinta directa sobre hueso (otros acentos) queda en
+   ≈1.45:1; evitar en textos pequeños. `?colores` / `?colors` conserva el selector.
 4. **Dos familias tipográficas**, como pide el brief. El ticket no usa
    monoespaciada por eso.
 5. **Nada prometido que no exista:** no se mencionan Uber Eats, lealtad,

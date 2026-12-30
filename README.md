@@ -30,8 +30,8 @@ Abre `http://localhost:5500`. No hay build ni npm.
 - **Hero:** copy aprobado por el cliente: «Gestión administrativa para
   restaurantes, desde la operación hasta las finanzas.» / «Administra inventario,
   compras, nómina, contabilidad y finanzas corporativas; controla pedidos, caja,
-  cocina y sucursales desde un sistema central.» Solo «Gestión administrativa»
-  queda resaltado.
+  cocina y sucursales desde un sistema central.» Se resaltan con marcador maíz
+  las palabras «administrativa», «operación» y «finanzas»; la letra va en tinta.
 - **Contenido:** se conservaron los textos base; el hero se actualizó con el copy
   aprobado. Se añadieron dos piezas con contenido del brief: la cinta con las cinco
   ideas y la sección «Hecho para México» (para quién es).
@@ -95,7 +95,8 @@ se puede borrar.
 ## Nota de contraste
 
 Con el maíz `#F6C445`, los botones usan tinta `#1C1612` y pasan AA con holgura
-(≈11:1). El resaltado en maíz sobre hueso queda en ≈1.45:1: es una decisión
-visual aprobada por el cliente y no cumple AA para texto. Si hiciera falta, se
-reemplaza por `--chile-hondo` o por un bloque de color. El verde de sellos,
-checks y WhatsApp se conserva como color funcional.
+(≈11:1). El H1 ya no usa maíz como tinta: usa un marcador maíz detrás de las
+palabras clave con letra tinta, que mantiene el contraste. El maíz como texto
+directo sobre hueso (otros acentos) queda en ≈1.45:1; si se requiere AA ahí,
+usar `--chile-hondo` o un bloque. El verde de sellos, checks y WhatsApp se
+conserva como color funcional.
